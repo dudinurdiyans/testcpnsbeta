@@ -1,0 +1,3192 @@
+[
+  {
+    "category": "TWK",
+    "question": "Rumusan Pancasila yang sah dan resmi tercantum dalam ...",
+    "options": [
+      {
+        "text": "Piagam Jakarta 22 Juni 1945",
+        "score": 0
+      },
+      {
+        "text": "Pembukaan UUD 1945 alinea keempat",
+        "score": 5
+      },
+      {
+        "text": "Batang Tubuh UUD 1945 Pasal 1",
+        "score": 0
+      },
+      {
+        "text": "Dekrit Presiden 5 Juli 1959",
+        "score": 0
+      },
+      {
+        "text": "Risalah sidang BPUPKI",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Rumusan Pancasila yang menjadi dasar negara tercantum dalam Pembukaan UUD 1945 alinea keempat.",
+    "id": 1
+  },
+  {
+    "category": "TWK",
+    "question": "Makna utama semboyan Bhinneka Tunggal Ika adalah ...",
+    "options": [
+      {
+        "text": "Perbedaan harus dihilangkan",
+        "score": 0
+      },
+      {
+        "text": "Persatuan dibangun dengan menyeragamkan budaya",
+        "score": 0
+      },
+      {
+        "text": "Berbeda-beda tetapi tetap satu",
+        "score": 5
+      },
+      {
+        "text": "Kepentingan daerah selalu diutamakan",
+        "score": 0
+      },
+      {
+        "text": "Setiap kelompok hidup terpisah",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Bhinneka Tunggal Ika mengakui keberagaman sekaligus menegaskan persatuan bangsa.",
+    "id": 2
+  },
+  {
+    "category": "TWK",
+    "question": "Lembaga yang berwenang mengubah dan menetapkan UUD menurut UUD 1945 adalah ...",
+    "options": [
+      {
+        "text": "Presiden",
+        "score": 0
+      },
+      {
+        "text": "DPR",
+        "score": 0
+      },
+      {
+        "text": "DPD",
+        "score": 0
+      },
+      {
+        "text": "MPR",
+        "score": 5
+      },
+      {
+        "text": "Mahkamah Konstitusi",
+        "score": 0
+      }
+    ],
+    "answer": 3,
+    "explanation": "Pasal 3 ayat (1) UUD 1945 menyatakan MPR berwenang mengubah dan menetapkan UUD.",
+    "id": 3
+  },
+  {
+    "category": "TWK",
+    "question": "Pernyataan bahwa Indonesia adalah negara hukum tercantum dalam UUD 1945 Pasal ...",
+    "options": [
+      {
+        "text": "1 ayat (1)",
+        "score": 0
+      },
+      {
+        "text": "1 ayat (2)",
+        "score": 0
+      },
+      {
+        "text": "1 ayat (3)",
+        "score": 5
+      },
+      {
+        "text": "2 ayat (1)",
+        "score": 0
+      },
+      {
+        "text": "3 ayat (2)",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Pasal 1 ayat (3) UUD 1945 menyatakan Negara Indonesia adalah negara hukum.",
+    "id": 4
+  },
+  {
+    "category": "TWK",
+    "question": "Contoh penerapan sila kedua Pancasila di lingkungan kerja adalah ...",
+    "options": [
+      {
+        "text": "Memaksakan pendapat kepada rekan",
+        "score": 0
+      },
+      {
+        "text": "Memperlakukan semua rekan secara manusiawi dan adil",
+        "score": 5
+      },
+      {
+        "text": "Mengutamakan kelompok sendiri",
+        "score": 0
+      },
+      {
+        "text": "Menghindari rekan yang berbeda pendapat",
+        "score": 0
+      },
+      {
+        "text": "Membiarkan perundungan",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Sila Kemanusiaan yang Adil dan Beradab menuntut penghormatan martabat manusia dan perlakuan adil.",
+    "id": 5
+  },
+  {
+    "category": "TWK",
+    "question": "Sikap yang paling mencerminkan sila ketiga Pancasila adalah ...",
+    "options": [
+      {
+        "text": "Mengutamakan persatuan di tengah perbedaan",
+        "score": 5
+      },
+      {
+        "text": "Mengutamakan kepentingan pribadi",
+        "score": 0
+      },
+      {
+        "text": "Menolak kerja sama lintas daerah",
+        "score": 0
+      },
+      {
+        "text": "Membatasi pergaulan berdasarkan suku",
+        "score": 0
+      },
+      {
+        "text": "Menganggap budaya sendiri paling tinggi",
+        "score": 0
+      }
+    ],
+    "answer": 0,
+    "explanation": "Sila Persatuan Indonesia menekankan persatuan dan kepentingan bangsa di atas kepentingan golongan.",
+    "id": 6
+  },
+  {
+    "category": "TWK",
+    "question": "Salah satu tujuan negara dalam Pembukaan UUD 1945 adalah ...",
+    "options": [
+      {
+        "text": "Memperluas wilayah negara",
+        "score": 0
+      },
+      {
+        "text": "Melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia",
+        "score": 5
+      },
+      {
+        "text": "Membentuk pemerintahan absolut",
+        "score": 0
+      },
+      {
+        "text": "Menghapus seluruh perbedaan",
+        "score": 0
+      },
+      {
+        "text": "Mengutamakan satu golongan",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Tujuan negara tercantum dalam alinea keempat Pembukaan UUD 1945.",
+    "id": 7
+  },
+  {
+    "category": "TWK",
+    "question": "Hak warga negara untuk memperoleh pendidikan dijamin dalam UUD 1945 Pasal ...",
+    "options": [
+      {
+        "text": "27 ayat (1)",
+        "score": 0
+      },
+      {
+        "text": "28A",
+        "score": 0
+      },
+      {
+        "text": "29 ayat (2)",
+        "score": 0
+      },
+      {
+        "text": "31 ayat (1)",
+        "score": 5
+      },
+      {
+        "text": "33 ayat (1)",
+        "score": 0
+      }
+    ],
+    "answer": 3,
+    "explanation": "Pasal 31 ayat (1) menyatakan setiap warga negara berhak mendapat pendidikan.",
+    "id": 8
+  },
+  {
+    "category": "TWK",
+    "question": "Bentuk negara Indonesia menurut UUD 1945 adalah ...",
+    "options": [
+      {
+        "text": "Federasi",
+        "score": 0
+      },
+      {
+        "text": "Serikat",
+        "score": 0
+      },
+      {
+        "text": "Kesatuan berbentuk republik",
+        "score": 5
+      },
+      {
+        "text": "Monarki konstitusional",
+        "score": 0
+      },
+      {
+        "text": "Konfederasi",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Pasal 1 ayat (1) UUD 1945 menyatakan Indonesia ialah Negara Kesatuan yang berbentuk Republik.",
+    "id": 9
+  },
+  {
+    "category": "TWK",
+    "question": "Contoh perilaku yang sesuai dengan prinsip musyawarah adalah ...",
+    "options": [
+      {
+        "text": "Mengambil keputusan sepihak",
+        "score": 0
+      },
+      {
+        "text": "Memberi kesempatan semua peserta menyampaikan pendapat",
+        "score": 5
+      },
+      {
+        "text": "Mengabaikan pendapat minoritas",
+        "score": 0
+      },
+      {
+        "text": "Memaksakan suara terbanyak tanpa diskusi",
+        "score": 0
+      },
+      {
+        "text": "Menunda keputusan tanpa alasan",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Musyawarah mengutamakan dialog, pertimbangan bersama, dan penghargaan terhadap pendapat.",
+    "id": 10
+  },
+  {
+    "category": "TWK",
+    "question": "Sumpah Pemuda diikrarkan pada tanggal ...",
+    "options": [
+      {
+        "text": "20 Mei 1908",
+        "score": 0
+      },
+      {
+        "text": "1 Juni 1945",
+        "score": 0
+      },
+      {
+        "text": "17 Agustus 1945",
+        "score": 0
+      },
+      {
+        "text": "28 Oktober 1928",
+        "score": 5
+      },
+      {
+        "text": "10 November 1945",
+        "score": 0
+      }
+    ],
+    "answer": 3,
+    "explanation": "Kongres Pemuda II menghasilkan ikrar Sumpah Pemuda pada 28 Oktober 1928.",
+    "id": 11
+  },
+  {
+    "category": "TWK",
+    "question": "BPUPKI dibentuk pada masa pendudukan ...",
+    "options": [
+      {
+        "text": "Belanda",
+        "score": 0
+      },
+      {
+        "text": "Inggris",
+        "score": 0
+      },
+      {
+        "text": "Jepang",
+        "score": 5
+      },
+      {
+        "text": "Portugis",
+        "score": 0
+      },
+      {
+        "text": "Sekutu",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "BPUPKI dibentuk oleh pemerintah pendudukan Jepang pada 1945 untuk menyelidiki persiapan kemerdekaan.",
+    "id": 12
+  },
+  {
+    "category": "TWK",
+    "question": "Proklamasi Kemerdekaan Indonesia dibacakan pada ...",
+    "options": [
+      {
+        "text": "1 Juni 1945",
+        "score": 0
+      },
+      {
+        "text": "17 Agustus 1945",
+        "score": 5
+      },
+      {
+        "text": "18 Agustus 1945",
+        "score": 0
+      },
+      {
+        "text": "27 Desember 1949",
+        "score": 0
+      },
+      {
+        "text": "5 Juli 1959",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Proklamasi dibacakan Soekarno didampingi Mohammad Hatta pada 17 Agustus 1945.",
+    "id": 13
+  },
+  {
+    "category": "TWK",
+    "question": "UUD 1945 disahkan oleh PPKI pada ...",
+    "options": [
+      {
+        "text": "17 Agustus 1945",
+        "score": 0
+      },
+      {
+        "text": "18 Agustus 1945",
+        "score": 5
+      },
+      {
+        "text": "19 Agustus 1945",
+        "score": 0
+      },
+      {
+        "text": "22 Agustus 1945",
+        "score": 0
+      },
+      {
+        "text": "27 Desember 1949",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "PPKI mengesahkan UUD 1945 serta memilih presiden dan wakil presiden pada 18 Agustus 1945.",
+    "id": 14
+  },
+  {
+    "category": "TWK",
+    "question": "Salah satu ciri wawasan nusantara adalah memandang wilayah Indonesia sebagai ...",
+    "options": [
+      {
+        "text": "Kumpulan wilayah yang terpisah",
+        "score": 0
+      },
+      {
+        "text": "Satu kesatuan politik, ekonomi, sosial budaya, dan pertahanan keamanan",
+        "score": 5
+      },
+      {
+        "text": "Wilayah yang hanya berpusat di Jawa",
+        "score": 0
+      },
+      {
+        "text": "Wilayah tanpa batas laut",
+        "score": 0
+      },
+      {
+        "text": "Daerah yang berdiri sendiri",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Wawasan Nusantara memandang Indonesia sebagai satu kesatuan dalam berbagai aspek kehidupan.",
+    "id": 15
+  },
+  {
+    "category": "TWK",
+    "question": "Nasionalisme yang sehat ditunjukkan dengan ...",
+    "options": [
+      {
+        "text": "Merendahkan bangsa lain",
+        "score": 0
+      },
+      {
+        "text": "Menolak kerja sama internasional",
+        "score": 0
+      },
+      {
+        "text": "Mencintai bangsa sendiri tanpa merendahkan bangsa lain",
+        "score": 5
+      },
+      {
+        "text": "Menganggap semua budaya asing buruk",
+        "score": 0
+      },
+      {
+        "text": "Mengutamakan konflik",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Nasionalisme yang inklusif mencintai bangsa sendiri sekaligus menghormati bangsa lain.",
+    "id": 16
+  },
+  {
+    "category": "TWK",
+    "question": "Dalam sistem pemerintahan presidensial Indonesia, Presiden berkedudukan sebagai ...",
+    "options": [
+      {
+        "text": "Kepala negara sekaligus kepala pemerintahan",
+        "score": 5
+      },
+      {
+        "text": "Ketua parlemen",
+        "score": 0
+      },
+      {
+        "text": "Ketua Mahkamah Agung",
+        "score": 0
+      },
+      {
+        "text": "Kepala daerah",
+        "score": 0
+      },
+      {
+        "text": "Pimpinan MPR",
+        "score": 0
+      }
+    ],
+    "answer": 0,
+    "explanation": "Dalam sistem presidensial, Presiden memegang kekuasaan pemerintahan dan menjadi kepala negara.",
+    "id": 17
+  },
+  {
+    "category": "TWK",
+    "question": "Lembaga yang memegang kekuasaan membentuk undang-undang menurut UUD 1945 adalah ...",
+    "options": [
+      {
+        "text": "Presiden saja",
+        "score": 0
+      },
+      {
+        "text": "DPR",
+        "score": 5
+      },
+      {
+        "text": "MA",
+        "score": 0
+      },
+      {
+        "text": "BPK",
+        "score": 0
+      },
+      {
+        "text": "KPU",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Pasal 20 ayat (1) UUD 1945 menyatakan DPR memegang kekuasaan membentuk undang-undang.",
+    "id": 18
+  },
+  {
+    "category": "TWK",
+    "question": "Pemilihan umum di Indonesia dilaksanakan berdasarkan asas ...",
+    "options": [
+      {
+        "text": "Terbuka, langsung, terbatas, dan rahasia",
+        "score": 0
+      },
+      {
+        "text": "Langsung, umum, bebas, rahasia, jujur, dan adil",
+        "score": 5
+      },
+      {
+        "text": "Bebas, wajib, terbuka, dan adil",
+        "score": 0
+      },
+      {
+        "text": "Umum, bertingkat, dan terbatas",
+        "score": 0
+      },
+      {
+        "text": "Rahasia, tertutup, dan mutlak",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Asas pemilu adalah langsung, umum, bebas, rahasia, jujur, dan adil (Luber Jurdil).",
+    "id": 19
+  },
+  {
+    "category": "TWK",
+    "question": "Contoh bela negara dalam kehidupan sehari-hari adalah ...",
+    "options": [
+      {
+        "text": "Menyebarkan informasi yang belum terverifikasi",
+        "score": 0
+      },
+      {
+        "text": "Mematuhi hukum dan berkontribusi positif bagi masyarakat",
+        "score": 5
+      },
+      {
+        "text": "Menghindari kewajiban warga negara",
+        "score": 0
+      },
+      {
+        "text": "Merusak fasilitas umum",
+        "score": 0
+      },
+      {
+        "text": "Menolak membayar pajak yang sah",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Bela negara dapat diwujudkan melalui kepatuhan hukum, kontribusi, dan menjaga persatuan.",
+    "id": 20
+  },
+  {
+    "category": "TWK",
+    "question": "Desentralisasi dalam penyelenggaraan pemerintahan terutama bertujuan ...",
+    "options": [
+      {
+        "text": "Menghapus pemerintah pusat",
+        "score": 0
+      },
+      {
+        "text": "Memberi kewenangan kepada daerah mengurus urusan tertentu sesuai aturan",
+        "score": 5
+      },
+      {
+        "text": "Membuat daerah menjadi negara merdeka",
+        "score": 0
+      },
+      {
+        "text": "Menghilangkan standar pelayanan",
+        "score": 0
+      },
+      {
+        "text": "Memusatkan semua keputusan di ibu kota",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Desentralisasi memberikan sebagian urusan pemerintahan kepada daerah otonom sesuai peraturan.",
+    "id": 21
+  },
+  {
+    "category": "TWK",
+    "question": "Lembaga yang memeriksa pengelolaan dan tanggung jawab keuangan negara adalah ...",
+    "options": [
+      {
+        "text": "BPK",
+        "score": 5
+      },
+      {
+        "text": "KPK",
+        "score": 0
+      },
+      {
+        "text": "KY",
+        "score": 0
+      },
+      {
+        "text": "KPU",
+        "score": 0
+      },
+      {
+        "text": "Komnas HAM",
+        "score": 0
+      }
+    ],
+    "answer": 0,
+    "explanation": "Badan Pemeriksa Keuangan (BPK) merupakan lembaga yang memeriksa pengelolaan dan tanggung jawab keuangan negara.",
+    "id": 22
+  },
+  {
+    "category": "TWK",
+    "question": "Sikap toleransi dalam masyarakat majemuk berarti ...",
+    "options": [
+      {
+        "text": "Menyetujui semua keyakinan orang lain",
+        "score": 0
+      },
+      {
+        "text": "Menghormati perbedaan tanpa harus meninggalkan keyakinan sendiri",
+        "score": 5
+      },
+      {
+        "text": "Menghindari semua kelompok berbeda",
+        "score": 0
+      },
+      {
+        "text": "Memaksakan kebiasaan mayoritas",
+        "score": 0
+      },
+      {
+        "text": "Membatasi hak kelompok minoritas",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Toleransi berarti menghormati hak dan perbedaan orang lain dalam kehidupan bersama.",
+    "id": 23
+  },
+  {
+    "category": "TWK",
+    "question": "Pancasila sebagai ideologi terbuka berarti ...",
+    "options": [
+      {
+        "text": "Nilai dasarnya dapat diganti setiap saat",
+        "score": 0
+      },
+      {
+        "text": "Nilai instrumental dan praksis dapat berkembang sesuai zaman tanpa mengubah nilai dasar",
+        "score": 5
+      },
+      {
+        "text": "Pancasila hanya berlaku pada masa tertentu",
+        "score": 0
+      },
+      {
+        "text": "Pancasila mengikuti ideologi negara lain",
+        "score": 0
+      },
+      {
+        "text": "Pancasila tidak memiliki nilai tetap",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Ideologi terbuka memungkinkan penjabaran nilai berkembang, sementara nilai dasar Pancasila tetap.",
+    "id": 24
+  },
+  {
+    "category": "TWK",
+    "question": "Hak dan kewajiban warga negara dalam bela negara diatur dalam UUD 1945 Pasal ...",
+    "options": [
+      {
+        "text": "27 ayat (3)",
+        "score": 5
+      },
+      {
+        "text": "28B ayat (1)",
+        "score": 0
+      },
+      {
+        "text": "29 ayat (1)",
+        "score": 0
+      },
+      {
+        "text": "30 ayat (2) saja",
+        "score": 0
+      },
+      {
+        "text": "34 ayat (1)",
+        "score": 0
+      }
+    ],
+    "answer": 0,
+    "explanation": "Pasal 27 ayat (3) menyatakan setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.",
+    "id": 25
+  },
+  {
+    "category": "TWK",
+    "question": "Lagu kebangsaan Indonesia adalah ...",
+    "options": [
+      {
+        "text": "Bagimu Negeri",
+        "score": 0
+      },
+      {
+        "text": "Garuda Pancasila",
+        "score": 0
+      },
+      {
+        "text": "Indonesia Raya",
+        "score": 5
+      },
+      {
+        "text": "Hari Merdeka",
+        "score": 0
+      },
+      {
+        "text": "Satu Nusa Satu Bangsa",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Indonesia Raya ditetapkan sebagai lagu kebangsaan Indonesia.",
+    "id": 26
+  },
+  {
+    "category": "TWK",
+    "question": "Perilaku antikorupsi yang tepat ketika menemukan gratifikasi terkait jabatan adalah ...",
+    "options": [
+      {
+        "text": "Menerima karena dianggap tradisi",
+        "score": 0
+      },
+      {
+        "text": "Menyimpan tanpa melapor",
+        "score": 0
+      },
+      {
+        "text": "Menolak atau melaporkan sesuai ketentuan yang berlaku",
+        "score": 5
+      },
+      {
+        "text": "Membagikan kepada rekan",
+        "score": 0
+      },
+      {
+        "text": "Meminta imbalan lain",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Pegawai harus menghindari konflik kepentingan serta menolak atau melaporkan gratifikasi sesuai aturan.",
+    "id": 27
+  },
+  {
+    "category": "TWK",
+    "question": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut ...",
+    "options": [
+      {
+        "text": "Keputusan partai",
+        "score": 0
+      },
+      {
+        "text": "Undang-Undang Dasar",
+        "score": 5
+      },
+      {
+        "text": "Perintah pejabat",
+        "score": 0
+      },
+      {
+        "text": "Kebiasaan daerah",
+        "score": 0
+      },
+      {
+        "text": "Keputusan pengadilan saja",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Pasal 1 ayat (2) UUD 1945 mengatur kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD.",
+    "id": 28
+  },
+  {
+    "category": "TWK",
+    "question": "Sikap yang tepat menghadapi berita provokatif bernuansa SARA adalah ...",
+    "options": [
+      {
+        "text": "Langsung membagikannya",
+        "score": 0
+      },
+      {
+        "text": "Membalas dengan ujaran kebencian",
+        "score": 0
+      },
+      {
+        "text": "Memeriksa sumber dan tidak menyebarkan informasi yang belum terverifikasi",
+        "score": 5
+      },
+      {
+        "text": "Menambahkan spekulasi",
+        "score": 0
+      },
+      {
+        "text": "Mengajak orang melakukan persekusi",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Literasi digital dan tanggung jawab sosial mengharuskan verifikasi informasi sebelum membagikannya.",
+    "id": 29
+  },
+  {
+    "category": "TWK",
+    "question": "Hari Lahir Pancasila diperingati setiap ...",
+    "options": [
+      {
+        "text": "1 Juni",
+        "score": 5
+      },
+      {
+        "text": "17 Agustus",
+        "score": 0
+      },
+      {
+        "text": "20 Mei",
+        "score": 0
+      },
+      {
+        "text": "28 Oktober",
+        "score": 0
+      },
+      {
+        "text": "10 November",
+        "score": 0
+      }
+    ],
+    "answer": 0,
+    "explanation": "Tanggal 1 Juni diperingati sebagai Hari Lahir Pancasila, merujuk pidato Soekarno pada 1 Juni 1945.",
+    "id": 30
+  },
+  {
+    "category": "TIU",
+    "question": "Deret angka: 3, 6, 12, 24, ... Angka berikutnya adalah?",
+    "options": [
+      {
+        "text": "36",
+        "score": 0
+      },
+      {
+        "text": "42",
+        "score": 0
+      },
+      {
+        "text": "48",
+        "score": 5
+      },
+      {
+        "text": "52",
+        "score": 0
+      },
+      {
+        "text": "60",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Setiap angka dikalikan 2. Jadi 24 × 2 = 48.",
+    "id": 31
+  },
+  {
+    "category": "TIU",
+    "question": "Deret angka: 2, 5, 10, 17, 26, ... Angka berikutnya adalah?",
+    "options": [
+      {
+        "text": "35",
+        "score": 0
+      },
+      {
+        "text": "36",
+        "score": 0
+      },
+      {
+        "text": "37",
+        "score": 5
+      },
+      {
+        "text": "38",
+        "score": 0
+      },
+      {
+        "text": "39",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Selisihnya 3, 5, 7, 9; selanjutnya 11. Jadi 26 + 11 = 37.",
+    "id": 32
+  },
+  {
+    "category": "TIU",
+    "question": "Jika 25% dari suatu bilangan adalah 80, bilangan tersebut adalah ...",
+    "options": [
+      {
+        "text": "240",
+        "score": 0
+      },
+      {
+        "text": "280",
+        "score": 0
+      },
+      {
+        "text": "300",
+        "score": 0
+      },
+      {
+        "text": "320",
+        "score": 5
+      },
+      {
+        "text": "360",
+        "score": 0
+      }
+    ],
+    "answer": 3,
+    "explanation": "Bilangan = 80 ÷ 0,25 = 320.",
+    "id": 33
+  },
+  {
+    "category": "TIU",
+    "question": "Harga barang Rp240.000 mendapat diskon 15%. Harga setelah diskon adalah ...",
+    "options": [
+      {
+        "text": "Rp196.000",
+        "score": 0
+      },
+      {
+        "text": "Rp200.000",
+        "score": 0
+      },
+      {
+        "text": "Rp204.000",
+        "score": 5
+      },
+      {
+        "text": "Rp208.000",
+        "score": 0
+      },
+      {
+        "text": "Rp216.000",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Diskon = 15% × 240.000 = 36.000. Harga akhir Rp204.000.",
+    "id": 34
+  },
+  {
+    "category": "TIU",
+    "question": "Perbandingan A:B = 3:5. Jika jumlah A dan B adalah 64, nilai B adalah ...",
+    "options": [
+      {
+        "text": "24",
+        "score": 0
+      },
+      {
+        "text": "32",
+        "score": 0
+      },
+      {
+        "text": "36",
+        "score": 0
+      },
+      {
+        "text": "40",
+        "score": 5
+      },
+      {
+        "text": "48",
+        "score": 0
+      }
+    ],
+    "answer": 3,
+    "explanation": "Total bagian 8. Satu bagian = 64/8 = 8; B = 5 × 8 = 40.",
+    "id": 35
+  },
+  {
+    "category": "TIU",
+    "question": "Rata-rata 6 bilangan adalah 14. Jika lima bilangan berjumlah 65, bilangan keenam adalah ...",
+    "options": [
+      {
+        "text": "17",
+        "score": 0
+      },
+      {
+        "text": "18",
+        "score": 0
+      },
+      {
+        "text": "19",
+        "score": 5
+      },
+      {
+        "text": "20",
+        "score": 0
+      },
+      {
+        "text": "21",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Jumlah enam bilangan = 6 × 14 = 84. Bilangan keenam = 84 − 65 = 19.",
+    "id": 36
+  },
+  {
+    "category": "TIU",
+    "question": "Sebuah pekerjaan selesai  dalam 12 hari oleh 4 orang dengan kemampuan sama. Jika dikerjakan 6 orang, waktu yang dibutuhkan adalah ...",
+    "options": [
+      {
+        "text": "6 hari",
+        "score": 0
+      },
+      {
+        "text": "7 hari",
+        "score": 0
+      },
+      {
+        "text": "8 hari",
+        "score": 5
+      },
+      {
+        "text": "9 hari",
+        "score": 0
+      },
+      {
+        "text": "10 hari",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Beban kerja 4 × 12 = 48 orang-hari. Dengan 6 orang: 48/6 = 8 hari.",
+    "id": 37
+  },
+  {
+    "category": "TIU",
+    "question": "Jarak 180 km ditempuh dalam 3 jam. Kecepatan rata-rata adalah ...",
+    "options": [
+      {
+        "text": "45 km/jam",
+        "score": 0
+      },
+      {
+        "text": "50 km/jam",
+        "score": 0
+      },
+      {
+        "text": "55 km/jam",
+        "score": 0
+      },
+      {
+        "text": "60 km/jam",
+        "score": 5
+      },
+      {
+        "text": "65 km/jam",
+        "score": 0
+      }
+    ],
+    "answer": 3,
+    "explanation": "Kecepatan = jarak/waktu = 180/3 = 60 km/jam.",
+    "id": 38
+  },
+  {
+    "category": "TIU",
+    "question": "Jika x + 7 = 19, maka 3x − 4 adalah ...",
+    "options": [
+      {
+        "text": "26",
+        "score": 0
+      },
+      {
+        "text": "30",
+        "score": 0
+      },
+      {
+        "text": "32",
+        "score": 5
+      },
+      {
+        "text": "34",
+        "score": 0
+      },
+      {
+        "text": "36",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "x = 12, sehingga 3(12) − 4 = 32.",
+    "id": 39
+  },
+  {
+    "category": "TIU",
+    "question": "Lima mesin menghasilkan 200 unit dalam 4 jam. Dengan laju sama, 3 mesin dalam 5 jam menghasilkan ...",
+    "options": [
+      {
+        "text": "120",
+        "score": 0
+      },
+      {
+        "text": "130",
+        "score": 0
+      },
+      {
+        "text": "140",
+        "score": 0
+      },
+      {
+        "text": "150",
+        "score": 5
+      },
+      {
+        "text": "160",
+        "score": 0
+      }
+    ],
+    "answer": 3,
+    "explanation": "Laju per mesin per jam = 200/(5×4) = 10. Hasil = 3×5×10 = 150.",
+    "id": 40
+  },
+  {
+    "category": "TIU",
+    "question": "Sinonim kata KREDIBEL adalah ...",
+    "options": [
+      {
+        "text": "Meragukan",
+        "score": 0
+      },
+      {
+        "text": "Dapat dipercaya",
+        "score": 5
+      },
+      {
+        "text": "Sementara",
+        "score": 0
+      },
+      {
+        "text": "Berlebihan",
+        "score": 0
+      },
+      {
+        "text": "Bertentangan",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Kredibel berarti dapat dipercaya atau memiliki kredibilitas.",
+    "id": 41
+  },
+  {
+    "category": "TIU",
+    "question": "Antonim kata OPTIMAL adalah ...",
+    "options": [
+      {
+        "text": "Maksimal",
+        "score": 0
+      },
+      {
+        "text": "Terbaik",
+        "score": 0
+      },
+      {
+        "text": "Minimum",
+        "score": 5
+      },
+      {
+        "text": "Ideal",
+        "score": 0
+      },
+      {
+        "text": "Efisien",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Optimal berarti paling baik atau maksimal; lawan makna yang paling tepat adalah minimum.",
+    "id": 42
+  },
+  {
+    "category": "TIU",
+    "question": "Analogi: Dokter : Pasien = Guru : ...",
+    "options": [
+      {
+        "text": "Buku",
+        "score": 0
+      },
+      {
+        "text": "Murid",
+        "score": 5
+      },
+      {
+        "text": "Sekolah",
+        "score": 0
+      },
+      {
+        "text": "Kelas",
+        "score": 0
+      },
+      {
+        "text": "Papan tulis",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Dokter memberikan layanan kepada pasien; guru mendidik murid.",
+    "id": 43
+  },
+  {
+    "category": "TIU",
+    "question": "Analogi: Kompas : Arah = Termometer : ...",
+    "options": [
+      {
+        "text": "Cuaca",
+        "score": 0
+      },
+      {
+        "text": "Suhu",
+        "score": 5
+      },
+      {
+        "text": "Waktu",
+        "score": 0
+      },
+      {
+        "text": "Jarak",
+        "score": 0
+      },
+      {
+        "text": "Kecepatan",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Kompas digunakan untuk mengetahui arah, termometer untuk mengukur suhu.",
+    "id": 44
+  },
+  {
+    "category": "TIU",
+    "question": "Semua analis teliti. Sebagian pegawai adalah analis. Kesimpulan yang tepat adalah ...",
+    "options": [
+      {
+        "text": "Semua pegawai teliti",
+        "score": 0
+      },
+      {
+        "text": "Sebagian pegawai teliti",
+        "score": 5
+      },
+      {
+        "text": "Tidak ada pegawai teliti",
+        "score": 0
+      },
+      {
+        "text": "Semua yang teliti adalah analis",
+        "score": 0
+      },
+      {
+        "text": "Sebagian analis bukan pegawai",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Pegawai yang termasuk analis memiliki sifat teliti; jadi sebagian pegawai teliti.",
+    "id": 45
+  },
+  {
+    "category": "TIU",
+    "question": "Jika semua arsip digital memiliki cadangan dan dokumen X adalah arsip digital, maka ...",
+    "options": [
+      {
+        "text": "Dokumen X tidak memiliki cadangan",
+        "score": 0
+      },
+      {
+        "text": "Dokumen X memiliki cadangan",
+        "score": 5
+      },
+      {
+        "text": "Semua cadangan adalah dokumen X",
+        "score": 0
+      },
+      {
+        "text": "Dokumen X pasti rahasia",
+        "score": 0
+      },
+      {
+        "text": "Tidak dapat disimpulkan",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Kesimpulan langsung dari premis: dokumen X termasuk arsip digital sehingga memiliki cadangan.",
+    "id": 46
+  },
+  {
+    "category": "TIU",
+    "question": "Urutan huruf: A, C, F, J, O, ... Huruf berikutnya adalah ...",
+    "options": [
+      {
+        "text": "S",
+        "score": 0
+      },
+      {
+        "text": "T",
+        "score": 0
+      },
+      {
+        "text": "U",
+        "score": 5
+      },
+      {
+        "text": "V",
+        "score": 0
+      },
+      {
+        "text": "W",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Posisi huruf bertambah 2, 3, 4, 5; berikutnya +6. O(15)+6=21 yaitu U.",
+    "id": 47
+  },
+  {
+    "category": "TIU",
+    "question": "Jika hari ini Rabu, 100 hari lagi adalah hari ...",
+    "options": [
+      {
+        "text": "Kamis",
+        "score": 0
+      },
+      {
+        "text": "Jumat",
+        "score": 5
+      },
+      {
+        "text": "Sabtu",
+        "score": 0
+      },
+      {
+        "text": "Minggu",
+        "score": 0
+      },
+      {
+        "text": "Senin",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "100 dibagi 7 bersisa 2. Dua hari setelah Rabu adalah Jumat.",
+    "id": 48
+  },
+  {
+    "category": "TIU",
+    "question": "Sebuah persegi memiliki sisi 9 cm. Kelilingnya adalah ...",
+    "options": [
+      {
+        "text": "18 cm",
+        "score": 0
+      },
+      {
+        "text": "27 cm",
+        "score": 0
+      },
+      {
+        "text": "36 cm",
+        "score": 5
+      },
+      {
+        "text": "45 cm",
+        "score": 0
+      },
+      {
+        "text": "81 cm",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Keliling persegi = 4 × sisi = 36 cm.",
+    "id": 49
+  },
+  {
+    "category": "TIU",
+    "question": "Luas persegi panjang dengan panjang 12 cm dan lebar 7 cm adalah ...",
+    "options": [
+      {
+        "text": "19 cm²",
+        "score": 0
+      },
+      {
+        "text": "38 cm²",
+        "score": 0
+      },
+      {
+        "text": "72 cm²",
+        "score": 0
+      },
+      {
+        "text": "84 cm²",
+        "score": 5
+      },
+      {
+        "text": "96 cm²",
+        "score": 0
+      }
+    ],
+    "answer": 3,
+    "explanation": "Luas = panjang × lebar = 12 × 7 = 84 cm².",
+    "id": 50
+  },
+  {
+    "category": "TIU",
+    "question": "Sebuah barang dibeli Rp150.000 dan dijual Rp180.000. Persentase keuntungan terhadap harga beli adalah ...",
+    "options": [
+      {
+        "text": "10%",
+        "score": 0
+      },
+      {
+        "text": "15%",
+        "score": 0
+      },
+      {
+        "text": "20%",
+        "score": 5
+      },
+      {
+        "text": "25%",
+        "score": 0
+      },
+      {
+        "text": "30%",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Untung 30.000; persentase = 30.000/150.000 × 100% = 20%.",
+    "id": 51
+  },
+  {
+    "category": "TIU",
+    "question": "Nilai 3/4 + 2/3 adalah ...",
+    "options": [
+      {
+        "text": "1 1/12",
+        "score": 0
+      },
+      {
+        "text": "1 1/6",
+        "score": 0
+      },
+      {
+        "text": "1 5/12",
+        "score": 5
+      },
+      {
+        "text": "1 1/2",
+        "score": 0
+      },
+      {
+        "text": "1 7/12",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Penyebut 12: 9/12 + 8/12 = 17/12 = 1 5/12.",
+    "id": 52
+  },
+  {
+    "category": "TIU",
+    "question": "Jika 2x − 5 = 17, nilai x² adalah ...",
+    "options": [
+      {
+        "text": "81",
+        "score": 0
+      },
+      {
+        "text": "100",
+        "score": 0
+      },
+      {
+        "text": "121",
+        "score": 5
+      },
+      {
+        "text": "144",
+        "score": 0
+      },
+      {
+        "text": "169",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "2x=22 sehingga x=11. Maka x²=121.",
+    "id": 53
+  },
+  {
+    "category": "TIU",
+    "question": "Dalam kelas 40 siswa, 60% adalah perempuan. Jumlah siswa laki-laki adalah ...",
+    "options": [
+      {
+        "text": "12",
+        "score": 0
+      },
+      {
+        "text": "14",
+        "score": 0
+      },
+      {
+        "text": "16",
+        "score": 5
+      },
+      {
+        "text": "18",
+        "score": 0
+      },
+      {
+        "text": "20",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Perempuan 24 siswa, laki-laki = 40 − 24 = 16.",
+    "id": 54
+  },
+  {
+    "category": "TIU",
+    "question": "Pola: 1, 4, 9, 16, 25, ... Angka berikutnya adalah ...",
+    "options": [
+      {
+        "text": "30",
+        "score": 0
+      },
+      {
+        "text": "32",
+        "score": 0
+      },
+      {
+        "text": "35",
+        "score": 0
+      },
+      {
+        "text": "36",
+        "score": 5
+      },
+      {
+        "text": "49",
+        "score": 0
+      }
+    ],
+    "answer": 3,
+    "explanation": "Deret kuadrat: 1², 2², 3², 4², 5²; berikutnya 6² = 36.",
+    "id": 55
+  },
+  {
+    "category": "TIU",
+    "question": "Jika A lebih tinggi dari B, dan C lebih rendah dari B, maka ...",
+    "options": [
+      {
+        "text": "A lebih rendah dari C",
+        "score": 0
+      },
+      {
+        "text": "C lebih tinggi dari A",
+        "score": 0
+      },
+      {
+        "text": "A lebih tinggi dari C",
+        "score": 5
+      },
+      {
+        "text": "A sama tinggi dengan C",
+        "score": 0
+      },
+      {
+        "text": "Tidak dapat dibandingkan",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "A > B dan B > C, sehingga A > C.",
+    "id": 56
+  },
+  {
+    "category": "TIU",
+    "question": "Kata yang tidak sekelompok adalah ...",
+    "options": [
+      {
+        "text": "Mawar",
+        "score": 0
+      },
+      {
+        "text": "Melati",
+        "score": 0
+      },
+      {
+        "text": "Anggrek",
+        "score": 0
+      },
+      {
+        "text": "Mangga",
+        "score": 5
+      },
+      {
+        "text": "Tulip",
+        "score": 0
+      }
+    ],
+    "answer": 3,
+    "explanation": "Mawar, melati, anggrek, dan tulip adalah bunga; mangga adalah buah/pohon buah.",
+    "id": 57
+  },
+  {
+    "category": "TIU",
+    "question": "Sebuah kendaraan menggunakan 8 liter bensin untuk 96 km. Dengan konsumsi sama, 15 liter dapat menempuh ...",
+    "options": [
+      {
+        "text": "160 km",
+        "score": 0
+      },
+      {
+        "text": "170 km",
+        "score": 0
+      },
+      {
+        "text": "180 km",
+        "score": 5
+      },
+      {
+        "text": "190 km",
+        "score": 0
+      },
+      {
+        "text": "200 km",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Jarak per liter = 96/8 = 12 km. Dengan 15 liter: 180 km.",
+    "id": 58
+  },
+  {
+    "category": "TIU",
+    "question": "Jika 40% dari x sama dengan 72, maka 15% dari x adalah ...",
+    "options": [
+      {
+        "text": "18",
+        "score": 0
+      },
+      {
+        "text": "24",
+        "score": 0
+      },
+      {
+        "text": "27",
+        "score": 5
+      },
+      {
+        "text": "30",
+        "score": 0
+      },
+      {
+        "text": "36",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "x = 72/0,4 = 180. 15% × 180 = 27.",
+    "id": 59
+  },
+  {
+    "category": "TIU",
+    "question": "Semua peserta yang lulus administrasi mengikuti SKD. Rina lulus administrasi. Kesimpulannya ...",
+    "options": [
+      {
+        "text": "Rina tidak mengikuti SKD",
+        "score": 0
+      },
+      {
+        "text": "Rina mengikuti SKD",
+        "score": 5
+      },
+      {
+        "text": "Rina pasti lulus SKD",
+        "score": 0
+      },
+      {
+        "text": "Semua peserta bernama Rina",
+        "score": 0
+      },
+      {
+        "text": "Tidak ada kesimpulan",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Rina memenuhi premis sebagai peserta yang lulus administrasi, sehingga mengikuti SKD.",
+    "id": 60
+  },
+  {
+    "category": "TIU",
+    "question": "Deret: 81, 27, 9, 3, ...",
+    "options": [
+      {
+        "text": "0",
+        "score": 0
+      },
+      {
+        "text": "1",
+        "score": 5
+      },
+      {
+        "text": "2",
+        "score": 0
+      },
+      {
+        "text": "6",
+        "score": 0
+      },
+      {
+        "text": "9",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Setiap suku dibagi 3. Jadi 3/3 = 1.",
+    "id": 61
+  },
+  {
+    "category": "TIU",
+    "question": "Sebuah rapat dimulai pukul 08.35 dan berlangsung 2 jam 45 menit. Rapat selesai pukul ...",
+    "options": [
+      {
+        "text": "10.50",
+        "score": 0
+      },
+      {
+        "text": "11.10",
+        "score": 0
+      },
+      {
+        "text": "11.20",
+        "score": 5
+      },
+      {
+        "text": "11.30",
+        "score": 0
+      },
+      {
+        "text": "11.40",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "08.35 + 2 jam 45 menit = 11.20.",
+    "id": 62
+  },
+  {
+    "category": "TIU",
+    "question": "Jika 5 buku berharga Rp75.000, harga 8 buku dengan harga satuan sama adalah ...",
+    "options": [
+      {
+        "text": "Rp100.000",
+        "score": 0
+      },
+      {
+        "text": "Rp110.000",
+        "score": 0
+      },
+      {
+        "text": "Rp120.000",
+        "score": 5
+      },
+      {
+        "text": "Rp125.000",
+        "score": 0
+      },
+      {
+        "text": "Rp135.000",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Harga satu buku Rp15.000. Delapan buku = Rp120.000.",
+    "id": 63
+  },
+  {
+    "category": "TIU",
+    "question": "Pilih pasangan yang memiliki hubungan sama: Kunci : Pintu",
+    "options": [
+      {
+        "text": "Pulpen : Kertas",
+        "score": 0
+      },
+      {
+        "text": "Sisir : Rambut",
+        "score": 0
+      },
+      {
+        "text": "Rem : Kendaraan",
+        "score": 5
+      },
+      {
+        "text": "Buku : Rak",
+        "score": 0
+      },
+      {
+        "text": "Lampu : Listrik",
+        "score": 0
+      }
+    ],
+    "answer": 2,
+    "explanation": "Kunci digunakan untuk mengunci/membuka pintu; rem digunakan untuk mengendalikan atau menghentikan kendaraan.",
+    "id": 64
+  },
+  {
+    "category": "TIU",
+    "question": "Sebuah tangki terisi 2/5 bagian. Setelah ditambah 30 liter, isinya menjadi 4/5 bagian. Kapasitas tangki adalah ...",
+    "options": [
+      {
+        "text": "60 liter",
+        "score": 0
+      },
+      {
+        "text": "75 liter",
+        "score": 5
+      },
+      {
+        "text": "90 liter",
+        "score": 0
+      },
+      {
+        "text": "100 liter",
+        "score": 0
+      },
+      {
+        "text": "120 liter",
+        "score": 0
+      }
+    ],
+    "answer": 1,
+    "explanation": "Tambahan 30 liter sama dengan 2/5 kapasitas. Kapasitas = 30 × 5/2 = 75 liter.",
+    "id": 65
+  },
+  {
+    "category": "TKP",
+    "question": "Anda mendapat tugas mendadak dengan tenggat hari ini, sementara pekerjaan rutin juga menumpuk. Apa tindakan Anda?",
+    "options": [
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menyusun prioritas, mengomunikasikan tenggat, lalu menyelesaikan tugas berdasarkan urgensi. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 66
+  },
+  {
+    "category": "TKP",
+    "question": "Seorang warga menyampaikan keluhan dengan nada tinggi karena layanan terlambat. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya mendengarkan dengan tenang, memverifikasi masalah, menjelaskan solusi dan estimasi waktu secara sopan. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 67
+  },
+  {
+    "category": "TKP",
+    "question": "Anda menemukan data laporan yang tidak sesuai dengan sumber aslinya menjelang rapat. Apa tindakan Anda?",
+    "options": [
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menelusuri sumber, memperbaiki jika terbukti salah, dan menyampaikan perubahan secara transparan. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 68
+  },
+  {
+    "category": "TKP",
+    "question": "Rekan meminta Anda membagikan kata sandi akun kantor agar pekerjaan lebih cepat. Bagaimana sikap Anda?",
+    "options": [
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menolak berbagi kredensial dan menawarkan cara kerja kolaboratif yang tetap sesuai prosedur keamanan. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 69
+  },
+  {
+    "category": "TKP",
+    "question": "Dalam rapat, pendapat Anda berbeda dengan mayoritas tim. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menyampaikan alasan berbasis data, mendengarkan masukan, lalu mendukung keputusan bersama yang sah. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 70
+  },
+  {
+    "category": "TKP",
+    "question": "Anda melihat rekan kerja baru kesulitan memahami aplikasi kerja. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya membantu menjelaskan langkah penggunaan dan membagikan panduan agar ia dapat mandiri. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 71
+  },
+  {
+    "category": "TKP",
+    "question": "Atasan meminta laporan cepat, tetapi sebagian data belum tervalidasi. Apa respons Anda?",
+    "options": [
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menyampaikan status data, memisahkan angka tervalidasi dan sementara, serta meminta waktu untuk verifikasi. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 72
+  },
+  {
+    "category": "TKP",
+    "question": "Anda menerima kritik atas hasil kerja yang menurut Anda sudah maksimal. Bagaimana respons Anda?",
+    "options": [
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menerima kritik secara terbuka, meminta contoh spesifik, dan menyusun perbaikan. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 73
+  },
+  {
+    "category": "TKP",
+    "question": "Anda mengetahui ada potensi konflik kepentingan dalam proses pengadaan. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya mengungkapkan potensi konflik melalui kanal yang tepat dan tidak terlibat dalam keputusan terkait. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 74
+  },
+  {
+    "category": "TKP",
+    "question": "Sistem layanan mengalami gangguan ketika antrean warga sedang panjang. Apa tindakan Anda?",
+    "options": [
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya memberi informasi yang jelas, menjalankan prosedur alternatif resmi, dan memperbarui warga secara berkala. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 75
+  },
+  {
+    "category": "TKP",
+    "question": "Anda ditugaskan bekerja dengan tim dari latar belakang budaya yang beragam. Apa sikap Anda?",
+    "options": [
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menghormati perbedaan, menyepakati cara kerja bersama, dan memastikan semua anggota mendapat ruang berkontribusi. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 76
+  },
+  {
+    "category": "TKP",
+    "question": "Rekan mengajak meninggalkan kantor sebelum jam kerja selesai tanpa alasan kedinasan. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya tetap menjalankan tanggung jawab dan mengingatkan rekan secara baik tentang aturan kerja. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 77
+  },
+  {
+    "category": "TKP",
+    "question": "Anda menemukan dokumen berisi data pribadi warga tersimpan di folder publik. Apa tindakan Anda?",
+    "options": [
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya membatasi akses sesuai kewenangan, melaporkan insiden, dan mengikuti prosedur perlindungan data. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 78
+  },
+  {
+    "category": "TKP",
+    "question": "Pekerjaan tim tertunda karena satu anggota belum menyelesaikan bagiannya. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menghubungi anggota tersebut, mencari hambatan, dan membantu menyusun pembagian kerja agar target tercapai. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 79
+  },
+  {
+    "category": "TKP",
+    "question": "Anda diminta mempelajari aplikasi baru dalam waktu singkat. Bagaimana Anda menyikapinya?",
+    "options": [
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya mempelajari panduan, mencoba fitur utama, dan meminta arahan spesifik bila menemui kendala. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 80
+  },
+  {
+    "category": "TKP",
+    "question": "Seorang kenalan meminta didahulukan dalam antrean layanan. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menjelaskan bahwa layanan mengikuti urutan dan standar yang sama bagi semua pemohon. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 81
+  },
+  {
+    "category": "TKP",
+    "question": "Anda menyadari telah melakukan kesalahan input yang memengaruhi laporan. Apa tindakan Anda?",
+    "options": [
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya segera melaporkan, mengoreksi berdasarkan sumber, dan mendokumentasikan perubahan. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 82
+  },
+  {
+    "category": "TKP",
+    "question": "Atasan memberi instruksi yang menurut Anda berpotensi melanggar prosedur. Apa respons Anda?",
+    "options": [
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya meminta klarifikasi, menyampaikan dasar prosedur, dan menggunakan jalur eskalasi bila tetap bermasalah. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 83
+  },
+  {
+    "category": "TKP",
+    "question": "Anda memiliki ide perbaikan proses, tetapi tim sudah nyaman dengan cara lama. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya mengusulkan uji coba kecil dengan manfaat dan indikator yang terukur. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 84
+  },
+  {
+    "category": "TKP",
+    "question": "Anda harus melayani warga yang memiliki kebutuhan aksesibilitas. Apa tindakan Anda?",
+    "options": [
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menanyakan kebutuhan yang diperlukan dan memberikan bantuan yang layak tanpa mengurangi martabatnya. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 85
+  },
+  {
+    "category": "TKP",
+    "question": "Rekan menyebarkan informasi internal yang belum dipastikan kebenarannya. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya mengingatkan untuk memeriksa sumber dan mengarahkan pada kanal komunikasi resmi. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 86
+  },
+  {
+    "category": "TKP",
+    "question": "Anda mendapat dua tugas penting dari dua atasan dengan tenggat berdekatan. Apa tindakan Anda?",
+    "options": [
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya mengklarifikasi prioritas dan tenggat kepada pihak terkait, lalu menyusun rencana kerja realistis. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 87
+  },
+  {
+    "category": "TKP",
+    "question": "Saat bekerja dari rumah, Anda mengalami gangguan internet menjelang tenggat. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya segera memberi kabar, mencari koneksi alternatif yang aman, dan mengirim progres yang sudah tersedia. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 88
+  },
+  {
+    "category": "TKP",
+    "question": "Anda melihat fasilitas umum kantor rusak dan membahayakan pengguna. Apa tindakan Anda?",
+    "options": [
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya mengamankan area jika memungkinkan dan segera melaporkan kepada unit penanggung jawab. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 89
+  },
+  {
+    "category": "TKP",
+    "question": "Warga tidak memahami persyaratan layanan yang tertulis cukup teknis. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menjelaskan dengan bahasa sederhana dan memastikan warga memahami langkah berikutnya. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 90
+  },
+  {
+    "category": "TKP",
+    "question": "Anda diminta menggantikan rekan yang berhalangan hadir. Bagaimana Anda bertindak?",
+    "options": [
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya mempelajari prioritas tugas, meminta serah terima informasi, dan menjalankan tugas sesuai kapasitas. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 91
+  },
+  {
+    "category": "TKP",
+    "question": "Tim Anda gagal mencapai target bulanan. Apa langkah Anda?",
+    "options": [
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya mengevaluasi penyebab bersama tim dan menyusun tindakan korektif yang terukur. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 92
+  },
+  {
+    "category": "TKP",
+    "question": "Anda menerima hadiah dari pengguna layanan setelah membantu proses administrasi. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menolak dengan sopan atau melaporkannya sesuai ketentuan gratifikasi yang berlaku. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 93
+  },
+  {
+    "category": "TKP",
+    "question": "Ada perubahan kebijakan kerja yang harus diterapkan segera. Bagaimana Anda menyikapinya?",
+    "options": [
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya mempelajari aturan baru, menyesuaikan proses, dan membantu menjelaskan perubahan kepada pihak terkait. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 94
+  },
+  {
+    "category": "TKP",
+    "question": "Rekan kerja sering terlambat menyerahkan data sehingga menghambat pekerjaan Anda. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya membahas kendala secara langsung, menyepakati tenggat dan format, lalu melakukan tindak lanjut. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 95
+  },
+  {
+    "category": "TKP",
+    "question": "Anda diminta menyampaikan presentasi di depan pimpinan dengan waktu persiapan terbatas. Apa tindakan Anda?",
+    "options": [
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya fokus pada pesan utama, memeriksa data kunci, dan berlatih menyampaikan secara ringkas. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 96
+  },
+  {
+    "category": "TKP",
+    "question": "Anda melihat komentar diskriminatif di grup kerja. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya mengingatkan pentingnya komunikasi saling menghormati dan melaporkan bila melanggar aturan. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 97
+  },
+  {
+    "category": "TKP",
+    "question": "Warga lanjut usia kesulitan menggunakan layanan digital. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya memberikan pendampingan sesuai kebutuhan dan memastikan proses tetap aman serta setara. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 98
+  },
+  {
+    "category": "TKP",
+    "question": "Anda menemukan peluang menghemat biaya operasional tanpa mengurangi kualitas layanan. Apa tindakan Anda?",
+    "options": [
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menyusun analisis manfaat-risiko dan mengajukan usulan melalui mekanisme yang berlaku. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 99
+  },
+  {
+    "category": "TKP",
+    "question": "Pekerjaan Anda selesai lebih cepat sementara anggota tim lain masih kewalahan. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menawarkan bantuan setelah memastikan tugas utama saya selesai dan koordinasi dengan tim. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 100
+  },
+  {
+    "category": "TKP",
+    "question": "Anda menerima instruksi yang kurang jelas. Apa tindakan Anda?",
+    "options": [
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya mengajukan pertanyaan klarifikasi tentang hasil, prioritas, dan tenggat sebelum mulai bekerja. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 101
+  },
+  {
+    "category": "TKP",
+    "question": "Seseorang meminta informasi yang bersifat rahasia tanpa kewenangan. Apa respons Anda?",
+    "options": [
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya tidak memberikan informasi tersebut dan menjelaskan mekanisme permintaan resmi. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 102
+  },
+  {
+    "category": "TKP",
+    "question": "Dalam tim, terjadi perdebatan yang mulai personal. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya mengembalikan diskusi pada fakta dan tujuan pekerjaan serta membantu merumuskan kesepakatan. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 103
+  },
+  {
+    "category": "TKP",
+    "question": "Anda ditugaskan di unit yang belum sesuai minat pribadi. Bagaimana sikap Anda?",
+    "options": [
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya tetap menjalankan tugas profesional, mempelajari kebutuhan unit, dan memberi kontribusi terbaik. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 104
+  },
+  {
+    "category": "TKP",
+    "question": "Anda menemukan prosedur yang berulang dan memperlambat pelayanan. Apa tindakan Anda?",
+    "options": [
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya memetakan proses dan mengusulkan penyederhanaan sesuai kewenangan serta aturan. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 105
+  },
+  {
+    "category": "TKP",
+    "question": "Ketika beban kerja meningkat, kualitas pekerjaan mulai berisiko menurun. Apa tindakan Anda?",
+    "options": [
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya mengatur ulang prioritas, menggunakan daftar pemeriksaan, dan mengomunikasikan risiko lebih awal. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 106
+  },
+  {
+    "category": "TKP",
+    "question": "Anda melihat rekan melakukan kesalahan kecil yang belum berdampak pada layanan. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menyampaikan koreksi secara pribadi dan membantu memastikan kesalahan tidak berulang. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 107
+  },
+  {
+    "category": "TKP",
+    "question": "Seorang warga tidak membawa dokumen lengkap dan meminta pengecualian. Apa tindakan Anda?",
+    "options": [
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menjelaskan persyaratan dan alternatif resmi yang tersedia tanpa memberikan perlakuan istimewa. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 108
+  },
+  {
+    "category": "TKP",
+    "question": "Anda harus menggunakan data dari beberapa unit dengan format berbeda. Apa yang Anda lakukan?",
+    "options": [
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      },
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menyepakati definisi dan format, memvalidasi konsistensi, lalu mencatat asumsi pengolahan. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 109
+  },
+  {
+    "category": "TKP",
+    "question": "Anda diminta bekerja lembur untuk keadaan mendesak. Apa respons Anda?",
+    "options": [
+      {
+        "text": "Menghindari keterlibatan karena khawatir membuat kesalahan.",
+        "score": 1
+      },
+      {
+        "text": "Mengambil inisiatif secara terukur, berkoordinasi, dan memastikan tindakan sesuai aturan.",
+        "score": 5
+      },
+      {
+        "text": "Segera bertindak sendiri agar pekerjaan cepat selesai tanpa banyak koordinasi.",
+        "score": 4
+      },
+      {
+        "text": "Meminta arahan terlebih dahulu dan menjalankan bagian yang menjadi tanggung jawab.",
+        "score": 3
+      },
+      {
+        "text": "Menunggu situasi berkembang sebelum menentukan tindakan.",
+        "score": 2
+      }
+    ],
+    "answer": 0,
+    "explanation": "Saya menilai urgensi dan kapasitas, berkoordinasi mengenai prioritas, lalu membantu sesuai ketentuan. Pilihan terbaik pada soal ini menekankan inisiatif, koordinasi, integritas, dan kepatuhan prosedur.",
+    "id": 110
+  }
+]
